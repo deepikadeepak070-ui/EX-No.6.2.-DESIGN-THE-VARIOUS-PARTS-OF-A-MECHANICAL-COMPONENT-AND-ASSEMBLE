@@ -24,30 +24,39 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+Here is the cleaned-up, structured **Procedure** for assembling the mechanical component using a bottom-up approach in Autodesk Fusion 360:
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+1. **Identify the Given Model:**
+Review the reference drawing and individual part geometries before starting the assembly.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+2. **Import the Components:** Menu path: Insert - Insert Derive.
+Bring all required individual parts (**Base**, **Finger**, **Gear Linkage**, and **Secondary Linkage**) into the active assembly workspace.
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+
+3. **Position the Base Model:**
+Place and ground the **Base** component onto the **X–Y plane** as the foundation for the assembly.
+
+
+4. **Align the Gear Linkage:** Menu path: Modify - Align.
+1. Select the **From** reference coordinates on the **Gear Linkage**.
+2. Select the corresponding **To** reference coordinates in its slot on the **Base**.
+3. Use the **Flip** option if the part initially faces the wrong orientation.
+
+
+5. **Align Remaining Components:** Use Modify - Move for fine-tuning.
+Repeat the alignment workflow for the **Finger** and **Secondary Linkage** into their respective slots on the base. If a part does not seat cleanly, adjust its distance or angle using the **Move** tool.
+
+
+
 
 ## INPUT: 
 ![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
 
 ## OUTPUT:
+<img width="1080" height="536" alt="image" src="https://github.com/user-attachments/assets/da9ca79e-8a98-4414-90a9-0e22529a9331" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/1aeaa117-9b03-4ce9-aabb-a245dad06daf" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
